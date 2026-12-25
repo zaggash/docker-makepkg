@@ -1,4 +1,4 @@
-FROM ghcr.io/archlinux/archlinux@sha256:29e904a2b9491102cd46bc28b3b3093d2f41eb1a92b07722e11e0cc5ac8b6c73
+FROM ghcr.io/archlinux/archlinux@sha256:fee9039fb2a54a4e7d8bfcfb15359edaf64b9307bf7778e89ed25132e607f260
 
 COPY run.sh /run.sh
 
